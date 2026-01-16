@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Ashanti Ortega</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --fondo-rosa: #fce4ec; 
+            --cuadro-beige: #f9f5f0;
+            --lila-borde: #e1bee7;
+            --rosa-texto: #d81b60;
+            --gris-difuminado: rgba(220, 220, 220, 0.7);
+        }
+
+        body {
+            background-color: var(--fondo-rosa);
+            background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* Barra superior */
+        .navbar {
+            background: var(--gris-difuminado);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            letter-spacing: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background-color: var(--cuadro-beige);
+            border-radius: 30px;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        /* Header */
+        .header-flex {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .nombre-manuscrito {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4rem;
+            color: var(--rosa-texto);
+            line-height: 1;
+        }
+        .foto-circular {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+        .subtitulo-header {
+            text-align: center;
+            font-weight: 400;
+            letter-spacing: 1px;
+            margin-bottom: 60px;
+        }
+
+        /* Secciones */
+        section { margin-bottom: 80px; }
+        h2 { 
+            text-align: center; 
+            color: var(--rosa-texto); 
+            letter-spacing: 3px;
+            margin-bottom: 40px;
+        }
+
+        /* Acerca de mí */
+        .acerca-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            gap: 20px;
+        }
+        .cuadro-blanco {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px solid var(--lila-borde);
+            font-size: 0.85rem;
+            line-height: 1.6;
+        }
+        .img-acerca { width: 100%; border-radius: 15px; }
+
+        /* Servicios (6 cuadros) */
+        .servicios-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .servicio-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px solid var(--lila-borde);
+            text-align: center;
+        }
+        .servicio-card h4 { color: var(--rosa-texto); margin-top: 0; font-size: 0.9rem; }
+        .servicio-card p { font-size: 0.75rem; color: black; margin: 0; }
+
+        /* Grids de Imágenes y Videos */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .grid-3 img, .grid-3 video {
+            width: 100%;
+            border-radius: 10px;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+        }
+        .horizontal { aspect-ratio: 16 / 9 !important; }
+
+        /* Animación Especial */
+        .animacion-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            gap: 10px;
+            align-items: center;
+        }
+        .animacion-layout img, .animacion-layout video {
+            width: 100%;
+            border-radius: 5px;
+            object-fit: cover;
+        }
+
+        /* Footer y Contacto */
+        .gracias-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 80px;
+        }
+        .contacto-box {
+            background: white;
+            border: 2px solid var(--lila-borde);
+            padding: 25px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        .contacto-item { display: flex; align-items: center; gap: 10px; font-weight: 500; }
+        .final-quote {
+            text-align: center;
+            margin-top: 30px;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">PORTAFOLIO</div>
+
+    <div class="container">
+        <header>
+            <div class="header-flex">
+                <div class="nombre-manuscrito">Ashanti<br>Ortega</div>
+                <img src="contenido/jol.jpeg" alt="Ashanti Ortega" class="foto-circular">
+            </div>
+            <div class="subtitulo-header">Creadora de Contenido Digital / Marketing y Diseño</div>
+        </header>
+
+        <section>
+    <h2>ACERCA DE MÍ</h2>
+    <div class="acerca-grid">
+        <div class="col-texto">
+            <div class="cuadro-blanco">
+                Soy Ingeniera en Entornos Virtuales y Negocios Digitales, egresada de la Universidad Tecnológica de Nezahualcóyotl...
+            </div>
+            <div class="cuadro-blanco">
+                Con enfoque en la creación de contenido digital, diseño visual y gestión de plataformas virtuales.
+            </div>
+        </div>
+        
+        <img src="contenido/ashanti.jpeg" alt="Bio" class="img-acerca">
+        
+        <div class="col-texto">
+            <div class="cuadro-blanco">
+                Cuento con experiencia en proyectos de diseño digital, comercio electrónico y redes sociales...
+            </div>
+            <div class="cuadro-blanco">
+                Integrando creatividad, tecnología y estrategia para desarrollar soluciones funcionales y atractivas.
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section>
+            <h2>¿QUÉ PUEDO HACER POR TI?</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card"><h4>Gestión de entornos virtuales</h4><p>Administración de plataformas digitales, ecommerce y organización de contenidos.</p></div>
+                <div class="servicio-card"><h4>Diseño de contenido digital</h4><p>Creación de contenido visual para redes sociales, identidad visual y diseño gráfico digital.</p></div>
+                <div class="servicio-card"><h4>Marketing digital</h4><p>Gestión de redes sociales, publicidad digital (Meta Ads y Google Ads) y difusión orgánica.</p></div>
+                <div class="servicio-card"><h4>Contenido multimedia</h4><p>Edición de video y animación básica para plataformas digitales.</p></div>
+                <div class="servicio-card"><h4>Análisis y optimización</h4><p>Análisis de métricas, interpretación de datos y mejora del rendimiento digital.</p></div>
+                <div class="servicio-card"><h4>Soporte administrativo digital</h4><p>Organización de documentación y apoyo en procesos administrativos digitales.</p></div>
+            </div>
+        </section>
+
+        <section>
+            <h2>PROYECTOS</h2>
+            <p><strong>Proyecto 1:</strong>Identidad Digital y Plataforma Web</p>
+            <p><strong></strong>Se desarrolló un nuevo logotipo y se definieron los valores e historia de la empresa para establecer una identidad de marca sólida. Posteriormente, se creó contenido digital para redes sociales, logrando un incremento de seguidores y fortaleciendo la presencia digital. Como parte del proyecto, se diseñó y desarrolló una página web tipo catálogo, permitiendo la visualización organizada de productos en un entorno digital funcional.</p>
+            <div class="grid-3">
+                <img src="contenido/mezcal.jpeg" alt="P1"><img src="contenido/resultado.jpeg" alt="P1"><img src="contenido/mez1.jpeg" alt="P1">
+                <img src="contenido/mez2.jpeg" alt="P1"><img src="contenido/mez3.jpeg" alt="P1"><img src="contenido/mez4.jpeg" alt="P1">
+            </div>
+        </section>
+        <section>
+            <p><strong>Proyecto 2:</strong>Gestión de Contenido y Entornos Digitales</p>
+            <p><strong></strong>Se gestionó el contenido digital para redes sociales,adaptando formatos y mensajes a cada plataforma. Se coordinó la identidad visual de las cuentas, asegurando coherencia gráfica y comunicativa. Además, se realizó el análisis de métricas para optimizar el rendimiento del contenido y mejorar el alcance e interacción en entornos digitales.</p>
+            <div class="grid-3">
+                <img src="contenido/ceo.jpeg" alt="P1"><img src="contenido/vol.jpeg" alt="P1"><img src="contenido/godin.jpeg" alt="P1"><img src="contenido/dogo.jpeg" alt="P1"><img src="contenido/aux.jpeg" alt="P1"><img src="contenido/cwc.jpeg" alt="P1"><img src="contenido/social.jpeg" alt="P1"><img src="contenido/lost.jpeg" alt="P1">
+                <img src="contenido/lol.jpg" alt="P1"><img src="contenido/pop.jpg" alt="P1"><img src="contenido/dad.jpg" alt="P1">
+            </div>
+        </section>
+
+        <section>
+            <h2>ANIMACIÓN</h2>
+            <p>Diseño y modelado 3D con creación de animaciones y simulación de movimiento.</p>
+            <div class="animacion-layout">
+                <img src="contenido/triangulo.jpeg" alt="Anim">
+                <img src="contenido/matybot.jpeg" alt="Anim">
+                <video controls class="vertical"><source src="contenido/mate.mp4" type="video/mp4"></video>
+            </div>
+        </section>
+
+        <section>
+            <h2>VIDEOS</h2>
+            <p>Producción y edición de videos con enfoque visual, ritmo y movimiento.</p>
+            <div class="grid-3">
+                <video controls><source src="contenido/video1.mp4" type="video/mp4"></video>
+                <video controls><source src="contenido/video2.mp4" type="video/mp4"></video>
+                <video controls><source src="contenido/video3.mp4" type="video/mp4"></video>
+            </div>
+        </section>
+
+        <section>
+            <h2>DISEÑOS</h2>
+            <p>Diseños y estrategias pensados para cumplir objetivos de marca y negocio.</p>
+            <div class="grid-3">
+                <img src="contenido/da1.jpg" alt="D1"><img src="contenido/da2.jpg" alt="D2"><img src="contenido/da3.jpg" alt="D3">
+                <img src="contenido/da4.jpg" alt="D4"><img src="contenido/da5.jpg" alt="D5"><img src="contenido/da6.jpg" alt="D6">
+                <img src="contenido/da7.jpg" alt="D7"><img src="contenido/da8.jpg" alt="D8"><img src="contenido/da9.jpg" alt="D9">
+                <img src="contenido/da10.jpg" alt="D10"><img src="contenido/da11.jpg" alt="D11"><img src="contenido/da12.jpg" alt="D12">
+            </div>
+        </section>
+
+        <section>
+            <h2>LOGOS e ILUSTRACIONES</h2>
+            <div class="grid-3">
+                <img src="contenido/divaga.jpeg" alt="L1"><img src="contenido/jadoniel.jpeg" alt="L2"><img src="contenido/mezcal.jpeg" alt="L3">
+                <img src="contenido/mark.jpeg" alt="I1"><img src="contenido/fresa.jpeg" alt="I2"><img src="contenido/wolf.jpeg" alt="I3">
+            </div>
+        </section>
+
+        <section>
+            <h2>FOTOGRAFÍA</h2>
+            <div class="grid-3">
+                <img src="contenido/foto1.jpeg" class="horizontal" alt="F1">
+                <img src="contenido/foto2.jpeg" class="horizontal" alt="F2">
+                <img src="contenido/foto3.jpeg" class="horizontal" alt="F3">
+                <img src="contenido/foto4.jpeg" class="horizontal" alt="F4">
+                <img src="contenido/foto5.jpeg" class="horizontal" alt="F5">
+                <img src="contenido/foto6.jpeg" class="horizontal" alt="F6">
+            </div>
+        </section>
+
+        <div class="gracias-flex">
+            <h2 style="margin:0">GRACIAS POR VER MI TRABAJO</h2>
+            <img src="contenido/foto28.jpeg" alt="Ashanti" style="width:150px; border-radius:15px;">
+        </div>
+
+        <div class="contacto-box">
+            <div class="contacto-item">📞 <span>+525633625459</span></div>
+            <div class="contacto-item">✉️ <span>ashanti.pach.27@mail.com</span></div>
+        </div>
+
+        <p class="final-quote">Me encantaría poder seguir creando nuevos proyectos y crecer en el mundo digital</p>
+    </div>
+
+</body>
+</html>
